@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>FASEKLO | Map</title>
+
     <!-- Leaflet Required Files -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
@@ -15,6 +17,7 @@
     <!-- Our Settings -->
     <link rel="stylesheet" href="css/map.css">
     <link rel="stylesheet" href="css/general.css">
+    <script src="JavaScript/storage.js" defer></script>
     <script src="JavaScript/map.js" defer></script>
 
 </head>
@@ -34,8 +37,8 @@
                 <a href="places.html">Saved Places</a>
             </div>
 
-            <a href="" class="secret">
-                <span>Secret Spot</span>
+            <a href="secret.html" class="secret">
+                <span>Create Spot</span>
             </a>
         </nav>
     </header>
@@ -54,29 +57,7 @@
             <div id="map"></div>
 
             <!-- Box Information -->
-            <article id="place-info" hidden>
-
-                <div class="place-header">
-                    <h2 id="place-name"></h2>
-                    <button id="close-info" type="button"
-                            aria-label="Close place information">
-                        X
-                    </button>
-                </div>
-
-                <p id="place-category"></p>
-
-                <h3>Address</h3>
-                <p id="place-address"></p>
-
-                <h3>Notes</h3>
-                <p id="place-notes"></p>
-
-                <h3>Coordinates</h3>
-                <p id="place-coordinates"></p>
-
-            </article>
-
+            <div class="box-place-info"></div>
         </section>
     </main>
 

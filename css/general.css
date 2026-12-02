@@ -1,4 +1,4 @@
-:root {
+    :root {
     --forest: #174D36;
     --cream: #F5F2E9;
     --sage: #D4E3D5;
@@ -10,11 +10,12 @@ body {
     background-color: var(--cream);
     display: flex;
     flex-direction: column;
-    min-width: 100vh;
+    min-height: 100vh;
 }
 
-main{
+main {
     flex: 1;
+    min-width: 0;
 }
 
 h1, h2, h3, h4 {
